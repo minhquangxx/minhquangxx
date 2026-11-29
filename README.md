@@ -1,16 +1,27 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**minhquangxx/minhquangxx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Quang Blue
 
-Here are some ideas to get you started:
+**Software Developer · iOS & macOS · Native Tooling**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[quangblue.com](https://quangblue.com)
+
+</div>
+
+## About
+
+I build and explore software across Apple platforms, with a particular interest in native development, systems programming, and developer tools. My public repositories include personal experiments and community projects.
+
+## Areas of Interest
+
+- Native iOS and macOS development
+- Systems programming with C and C++
+- Developer tooling and software internals
+
+## Languages in My Public Repositories
+
+C++ · C · C# · JavaScript · Go
+
+---
+
+For more about me, visit [quangblue.com](https://quangblue.com) or browse my [repositories](https://github.com/minhquangxx?tab=repositories).
