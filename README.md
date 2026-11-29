@@ -22,6 +22,12 @@ I build and explore software across Apple platforms, with a particular interest 
 
 C++ · C · C# · JavaScript · Go
 
+## Quang Blue iOS Community
+
+- [Discord Community](https://discord.gg/quangblueios)
+- [Telegram Channel](https://t.me/quangblueios_channel)
+- [Owner on Telegram](https://t.me/quangblueios)
+
 ---
 
 For more about me, visit [quangblue.com](https://quangblue.com) or browse my [repositories](https://github.com/minhquangxx?tab=repositories).
